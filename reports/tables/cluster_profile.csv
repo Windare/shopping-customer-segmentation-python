@@ -1,0 +1,6 @@
+cluster,segment,customer_count,avg_age,avg_income_k,avg_spending_score
+2,Lower income / high spending,22,25.27,25.73,79.36
+4,Lower income / low spending,23,45.22,26.3,20.91
+0,Middle income / middle spending,81,42.72,55.3,49.52
+1,High income / high spending,39,32.69,86.54,82.13
+3,High income / low spending,35,41.11,88.2,17.11

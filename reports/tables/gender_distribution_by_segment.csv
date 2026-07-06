@@ -1,0 +1,6 @@
+segment,Female,Male
+High income / high spending,0.538,0.462
+High income / low spending,0.457,0.543
+Lower income / high spending,0.591,0.409
+Lower income / low spending,0.609,0.391
+Middle income / middle spending,0.593,0.407
