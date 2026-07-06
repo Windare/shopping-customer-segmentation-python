@@ -77,26 +77,6 @@ The K-Means model separates customers into five broad groups based on annual inc
 
 The segment labels are descriptive and based on the cluster centers, not fixed categories from the original dataset.
 
-## How to run the project
-
-Install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the analysis:
-
-```bash
-python run_analysis.py
-```
-
-Or open the notebook:
-
-```text
-notebooks/01_customer_segmentation_kmeans.ipynb
-```
-
 ## What I practised
 
 - Exploratory data analysis with Python
